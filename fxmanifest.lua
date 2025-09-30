@@ -1,7 +1,7 @@
 fx_version 'cerulean'
 game 'gta5'
 
-author 'Renčikas - Renčikas#1764'
+author 'zeobug'
 lua54 'yes'
 
 client_scripts { 'editable/**/client.lua', 'client.lua' }
